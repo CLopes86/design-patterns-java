@@ -44,4 +44,5 @@ O foco não é apenas escrever código que compila, mas aplicar os princípios *
 Estou constantemente a explorar a Engenharia de Software e Arquitetura de Sistemas.
 Se tiveres sugestões de refatorização ou quiseres discutir padrões:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](SEU_LINK_DO_LINKEDIN_AQUI)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/cesaltino-lopes-55274b176/)
+[![Email](https://img.shields.io/badge/Email-c.lopes46cv%40gmail.com-red?style=flat&logo=gmail&logoColor=white)](mailto:c.lopes46cv@gmail.com)
